@@ -24,4 +24,8 @@ summary(model4)
 plot.gam(model4, all.terms = T)
 gam.check(model4)
 
-
+#model 4
+model5<- gam(formula = disp~s(mpg, k=6)+s(hp, k=4)+s(drat), family = gaussian(),data=mtcars)
+summary(model5)
+plot.gam(model5, all.terms = T)
+gam.check(model5)
