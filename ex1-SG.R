@@ -17,3 +17,11 @@ model3 <- gam(formula = disp~s(mpg, k=4)+s(hp, k=4),data=mtcars)
 summary(model3)
 plot.gam(model3)
 gam.check(model3)
+
+#model 4
+model4 <- gam(formula = disp~s(mpg, k=6)+s(hp, k=4), family = gaussian(),data=mtcars)
+summary(model4)
+plot.gam(model4, all.terms = T)
+gam.check(model4)
+
+
